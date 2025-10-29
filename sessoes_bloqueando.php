@@ -13,9 +13,10 @@
 	 ?>
 </head>
 <body>
-	<h2>Bem vindo, <?php echo $_SESSION['nome']; ?></h2>
+	<h2>Bem vindo, <?php echo $_SESSION['nome']; ?> !</h2>
 
 	<p>Data: </p> <?php echo date("d/m/Y"); ?>
 	<p>Hora: </p> <?php echo date("H:i:s"); ?>
+
 </body>
 </html>
