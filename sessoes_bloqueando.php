@@ -18,5 +18,7 @@
 	<p>Data: </p> <?php echo date("d/m/Y"); ?>
 	<p>Hora: </p> <?php echo date("H:i:s"); ?>
 
+	<a href="sessoes_verifica_sessao.php">Área do Administrador</a>
+
 </body>
 </html>

@@ -8,14 +8,15 @@
 	<?php 
 		session_start();
 
-		if ($_SESSION['nome'] != 'master') {
+		if ($_SESSION['nome'] != 'adminGeral') {
 			session_destroy();
 
-			header("location: sessoes_bloqueando.php")
+			header("location: session.php");
 		}
 	?>
 </head>
 <body>
-	<b>Página Autorizada</b>
+	<h1>CONTROLE GERAL</h1>
+	<h3>Bem vindo, <?php echo $_SESSION['nome'] ?></h3>
 </body>
 </html>
